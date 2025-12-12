@@ -1,70 +1,218 @@
-<a name="readme-top"></a>
+# Deep Q-Learning (DQN) Implementation in PyTorch
 
-# Implement DQN in PyTorch - Beginner Tutorials
+This repository contains a modular and robust implementation of Deep Q-Networks (DQN) and its advanced variants, **Double DQN** and **Dueling DQN**, using PyTorch. It is designed to solve various OpenAI Gymnasium environments, including classic control tasks and Atari games.
 
-This repository contains an implementation of the DQN algorithm from my Deep Q-Learning, aka Deep Q-Network (DQN), YouTube ([@johnnycode](https://www.youtube.com/@johnnycode)) tutorial series. In this series, we code the DQN algorithm from scratch with Python and PyTorch, and then use it to train the Flappy Bird game. If you find the code and tutorials helpful, please consider supporting me:
+## Table of Contents
+1. [Methodologies](#methodologies)
+    - [Deep Q-Network (DQN)](#deep-q-network-dqn)
+    - [Double DQN (DDQN)](#double-dqn-ddqn)
+    - [Dueling DQN](#dueling-dqn)
+2. [Environments](#environments)
+    - [Cart Pole](#cart-pole)
+    - [Atari Breakout](#atari-breakout)
+    - [Lunar Lander](#lunar-lander)
+3. [Setup and Installation](#setup-and-installation)
+4. [Hyperparameter Configuration](#hyperparameter-configuration)
+5. [Execution and Usage](#execution-and-usage)
+6. [Implementation Summary](#implementation-summary)
 
-<a href='https://www.buymeacoffee.com/johnnycode'><img src="https://cdn.buymeacoffee.com/buttons/default-blue.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+---
 
+## Methodologies
 
-If you are brand new to Reinforcement Learning, you may want to start with my Q-Learning tutorials first, then continue on to Deep Q-Learning: https://github.com/johnnycode8/gym_solutions
+### Deep Q-Network (DQN)
+**Deep Q-Learning** combines Q-Learning with Deep Neural Networks to solve Reinforcement Learning problems with high-dimensional state spaces.
 
-## 1. Install FlappyBird Gymnasium & Setup Development Environment
-We'll set up our development environment on VSCode and Conda, and then install Flappy Bird Gymnasium, PyTorch, and Tensorflow (we'll use Tensorflow's TensorBoard to monitor training progress). There are 2 versions of Flappy Bird, one version provides the position of the last pipe, the next pipe, and the bird and the other version that provides RGB (image) frames. The RGB version requires a Convolutional Neural Network, which is more complicated, while the positional values version can be trained using a regular Neural Network. We'll start with the positional version and maybe tackle the RGB version in the future.
+- **Q-Learning**: A value-based method where the agent learns a Q-function $Q(s, a)$ that estimates the expected future reward of taking action $a$ in state $s$.
+- **Neural Network Approximation**: Instead of a Q-table (which is impractical for large state spaces), a Neural Network is used to approximate the Q-function.
+- **Experience Replay**: Transitions $(s, a, r, s', done)$ are stored in a replay buffer. The network is trained on random mini-batches from this buffer. This breaks the correlation between consecutive samples and stabilizes training.
+- **Target Network**: A separate network (Target DQN) is used to calculate the target Q-values. Its weights are updated (synced) with the Policy DQN's weights periodically. This prevents the "moving target" problem and further stabilizes training.
 
-<a href='https://youtu.be/arR7KzlYs4w&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/arR7KzlYs4w/0.jpg' width='400' alt='Install FlappyBird Gymnasium'/></a>
+**Loss Function**:
+$$ L = \mathbb{E} \left[ (r + \gamma \max_{a'} Q_{target}(s', a') - Q_{policy}(s, a))^2 \right] $$
 
-## 2. Implement the Deep Q-Network Module
- A Deep Q-Network is nothing more than a regular Neural Network with fully connected layers. This network is the brain of the bird. What makes this neural network special is that the network's input layer represents the State of the environment and the output layer represents the expected Q-values of the set of Actions. The State is a combination of the position of the last pipe, the next pipe, and the bird. The Action with the highest Q-value is the best Action for a given State.
+### Double DQN (DDQN)
+**Double DQN** addresses the **overestimation bias** found in standard DQN. In standard DQN, the max operator $\max_{a'} Q_{target}(s', a')$ tends to overestimate Q-values because it always picks the maximum value, even if it's high due to noise.
 
-<a href='https://youtu.be/RVMpm86equc&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/RVMpm86equc/0.jpg' width='400' alt='Implement Deep Q-Network Module'/></a>
+**Solution**: Decouple action selection from action evaluation.
+1. **Selection**: Use the **Policy Network** to select the best action for the next state: $a^* = \text{argmax}_{a'} Q_{policy}(s', a')$.
+2. **Evaluation**: Use the **Target Network** to calculate the Q-value of that action: $Q_{target}(s', a^*)$.
 
-## 3. Implement Experience Replay & Load Hyperparameters from YAML
-The concept of Experience Replay is to collect a large set of "experiences" so that the DQN can be trained using smaller samples. Experience Replay is essential because we need to show the neural network many examples of similar situations to help it learn general patterns. An "experience" consists of the current state, the action that was taken, the resulting new state, the reward that was received, and a flag to indicate if the new state is terminal. When training, we randomly sample from this memory to ensure diverse training data. We also create a separate hyperparameter file to manage parameters like replay memory size, training batch size, and Epsilon for the Epsilon-Greedy algorithm. This way, we can easily change these parameters for different environments.
+**Target Formula**:
+$$ Y = r + \gamma Q_{target}(s', \text{argmax}_{a'} Q_{policy}(s', a')) $$
 
-<a href='https://youtu.be/y3BSPfmMIkA&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/y3BSPfmMIkA/0.jpg' width='400' alt='Implement Experience Replay'/></a>
+### Dueling DQN
+**Dueling DQN** modifies the neural network architecture to better estimate state values. It splits the network into two streams after the convolutional/feature layers:
+1. **Value Stream $V(s)$**: Estimates the value of being in state $s$ (how good is the state itself?).
+2. **Advantage Stream $A(s, a)$**: Estimates the advantage of taking action $a$ in state $s$ (how much better is this action than the average?).
 
-## 4. Implement Epsilon-Greedy & Debug the Training Loop
-The Epsilon-Greedy algorithm is use for exploration (bird taking random action) and exploitation (bird taking best known action at the moment). We start by initializing the Epsilon value to 1, so initially, the agent will choose 100% random actions. As the training progresses, we'll slowly decay Epsilon, making the agent more likely to select actions based on its learned policy. We'll also convert all necessary inputs to tensors before feeding them into our PyTorch-implemented DQN, so we could use CUDA (GPU) to train the network.
+**Aggregation**:
+$$ Q(s, a) = V(s) + \left( A(s, a) - \frac{1}{|\mathcal{A}|} \sum_{a'} A(s, a') \right) $$
 
-<a href='https://youtu.be/2zwbCPpp3do&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/2zwbCPpp3do/0.jpg' width='400' alt='Implement Epsilon-Greedy'/></a>
+**Benefit**: This allows the agent to learn which states are valuable without having to learn the effect of every action in that state. This is particularly useful in states where the choice of action doesn't affect the outcome much.
 
-## 5. Implement the Target Network
-Using the DQN module from earlier, we instantiate a Policy Network and a Target Network. The Target Network starts off identical to the Policy Network. The Policy Network represents the brain of the bird; this is the network that we train. The Target Network is used to estimate target Q-values, which is used to train the Policy Network. While it is possible to use the Policy Network to perform the Q-value estimation, the Policy Network is constantly changing during training, so it is more stable to use a Target Network for estimation. After a number of steps (actions), we sync the two networks by copying the Policy Network's weights and biases into the Target Network.
+---
 
-<a href='https://youtu.be/vYRpJo-KMSw&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/vYRpJo-KMSw/0.jpg' width='400' alt='Implement Target Network'/></a>
+## Environments
 
-## 6. Explain Loss, Backpropagation, and Gradient Descent
-In case you are not familar with how Neural Networks learn, this video explains the high-level process. The Loss (using Mean Squared Error function, as an example) measures how far our current policy's Q-values are from our target Q-values. Gradient Descent is used to calculate the slope (gradient) of the loss function, which provides an indication of the direction to adjust the weights and biases to lower loss. Backpropagation is the process of performing Gradient Descent and adjusting the weights and biases in the direction that minimizes the loss.
+### Cart Pole
+**Environment ID**: `CartPole-v1`
+A pole is attached by an un-actuated joint to a cart, which moves along a frictionless track. The system is controlled by applying a force of +1 or -1 to the cart.
 
-<a href='https://youtu.be/DEqh8rgkLcw&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/DEqh8rgkLcw/0.jpg' width='400' alt='Explain Loss, Backpropagation, Gradient Descent'/></a>
+- **Goal**: Prevent the pole from falling over.
+- **Observation Space (Box(4))**:
+  1. Cart Position
+  2. Cart Velocity
+  3. Pole Angle
+  4. Pole Angular Velocity
+- **Action Space (Discrete(2))**:
+  - `0`: Push cart to the left.
+  - `1`: Push cart to the right.
+- **Reward**: +1 for every step taken.
+- **Termination**: Pole Angle > ±12°, Cart Position > ±2.4, or 500 steps.
 
-## 7. Optimize Target Network PyTorch Calculations
-In the implementation of the Target Network calculations from earlier, we're looping through a batch of experiences and calculating target Q-values for each one. That code is easy to read and understand, however, it is slow to execute because we're processing each experience one at a time. PyTorch is capable of processing the whole batch at once, which is much more efficient. We'll modify the code to take advantage of PyTorch's computational capabilities.
+### Atari Breakout
+**Environment ID**: `ALE/Breakout-v5` or `BreakoutNoFrameskip-v4`
+A classic Atari game where the player controls a paddle to bounce a ball and destroy a wall of bricks.
 
-<a href='https://youtu.be/kaXdV1pk8b4&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/kaXdV1pk8b4/0.jpg' width='400' alt='Optimize Target Network PyTorch Calculations'/></a>
+- **Goal**: Clear the screen of bricks.
+- **Observation Space**:
+  - **Pixel**: `(210, 160, 3)` RGB image. Typically preprocessed to grayscale and resized (e.g., 84x84).
+  - **RAM**: `(128,)` byte array representing the console's memory.
+- **Action Space (Discrete(4))**:
+  - `0`: NOOP (Do nothing)
+  - `1`: FIRE (Launch ball)
+  - `2`: RIGHT
+  - `3`: LEFT
+- **Reward**: Points are awarded for destroying bricks. Higher rows yield more points.
+- **Termination**: The agent loses a life (5 lives total).
 
-## 8. Test DQN Algorithm on CartPole-v1
-Reinforcement Learning is fragile as there are many factors that can cause training to fail. We want to make sure that the DQN code we have is bug free. We can test the DQN code on a simple environment that can give us feedback quickly. The Gymnasium Cart Pole environment is perfect for that. Once we are certain that the code is solid, we can finally train Flappy Bird!
+### Lunar Lander
+**Environment ID**: `LunarLander-v3`
+The goal is to land the lander on the landing pad at coordinates (0,0).
 
-<a href='https://youtu.be/Ejv8yv5-i0M&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/Ejv8yv5-i0M/0.jpg' width='400' alt='est DQN Algorithm on CartPole-v1'/></a>
+- **Goal**: Land safely between the yellow flags.
+- **Observation Space (Box(8))**:
+  - Coordinates (x, y)
+  - Linear velocities (vx, vy)
+  - Angle
+  - Angular velocity
+  - Left leg contact (bool)
+  - Right leg contact (bool)
+- **Action Space (Discrete(4))**:
+  - `0`: Do nothing
+  - `1`: Fire left orientation engine
+  - `2`: Fire main engine
+  - `3`: Fire right orientation engine
+- **Reward**:
+  - Moving to landing pad: ~100-140 points.
+  - Landing safely: +100 points.
+  - Crash: -100 points.
+  - Leg ground contact: +10 points per leg.
+  - Main engine firing: -0.3 points per frame.
+  - Side engine firing: -0.03 points per frame.
 
-## 9. Train DQN Algorithm on Flappy Bird!
-Finally, we can train our DQN algorithm on Flappy Bird! I'll show the results of a 24-hour training session. The bird can fly past quite a few pipe, however, it did not learn to fly indefinitely, that requires perhaps several days of training. I explain why it takes so long to train using DQN.
+---
 
-<a href='https://youtu.be/P7bnuiTVJS8&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/P7bnuiTVJS8/0.jpg' width='400' alt='Train DQN Algorithm on Flappy Bird'/></a>
+## Setup and Installation
 
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/yourusername/dqn_pytorch.git
+   cd dqn_pytorch
+   ```
 
-## 10. Double DQN Explained and Implemented
-Since the introduction of DQN, there has been many enhancements to the algorithm. Double DQN (DDQN) was the first major enhancement. I explain the concept behind Double DQN using Flappy Bird as an example. The main objective of Double DQN is to reduce the time wasted exploring paths that don't lead to a good outcomes. However, it's important to note that DDQN may not always lead to significant performance gains in all environments.
+2. **Install Dependencies**:
+   It is recommended to use a virtual environment.
+   ```bash
+   pip install -r requirement.txt
+   ```
+   *Note: Ensure you have `swig` installed for Box2D (LunarLander).*
 
-<a href='https://youtu.be/FKOQTdcKkN4&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/FKOQTdcKkN4/0.jpg' width='400' alt='Double DQN Explained and Implemented'/></a>
+---
 
+## Hyperparameter Configuration
 
-## 11. Dueling DQN Explained and Implemented
-Dueling Architecture or Dueling DQN is another enhancement to the DQN algorithm. The main objective of Dueling DQN is to improve training efficiency by splitting the Q-values into two components: Value and Advantages. I explain the concept behind Dueling DQN using Flappy Bird as an example and also implement the Dueling Architecture changes in the DQN module.
+The training configuration is managed via `hyperparameters.yml`. This allows you to define multiple "sets" of hyperparameters for different experiments.
 
-<a href='https://youtu.be/3ILECq5qxSk&list=PL58zEckBH8fCMIVzQCRSZVPUp3ZAVagWi'><img src='https://img.youtube.com/vi/3ILECq5qxSk/0.jpg' width='400' alt='Dueling DQN Explained and Implemented'/></a>
+### Generalized Hyperparameter Setup
 
+| Parameter | Description |
+|-----------|-------------|
+| `env_id` | The Gymnasium environment ID (e.g., `LunarLander-v3`). |
+| `replay_memory_size` | Maximum number of transitions to store in the replay buffer. |
+| `mini_batch_size` | Number of samples used for each training step. |
+| `epsilon_init` | Initial value of epsilon (exploration rate). |
+| `epsilon_decay` | Multiplicative decay factor for epsilon per episode. |
+| `epsilon_min` | Minimum value for epsilon. |
+| `network_sync_rate` | How many steps to wait before copying Policy weights to Target network. |
+| `learning_rate_a` | Learning rate ($\alpha$) for the optimizer (Adam). |
+| `discount_factor_g` | Discount factor ($\gamma$) for future rewards (0.99 is standard). |
+| `stop_on_reward` | Training stops when the agent reaches this reward. |
+| `fc1_nodes` | Architecture of the fully connected layers (e.g., `[256, 128]`). |
+| `enable_double_dqn` | `True` to enable Double DQN, `False` for standard DQN. |
+| `enable_dueling_dqn` | `True` to enable Dueling Architecture. |
+| `loss_fn` | Loss function: `mse`, `huber`, or `smoothloss` (Smooth L1). |
+| `learning_starts` | Number of steps to collect before training begins (warmup). |
+| `train_every_n_steps` | Frequency of training steps (e.g., train every 4 environment steps). |
+| `gradient_steps` | How many gradient updates to perform per training call. |
+| `max_episode_steps` | Force episode termination after N steps (prevents getting stuck). |
+| `clip_rewards` | Clip rewards to [-1, 1] (common in Atari). |
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+---
+
+## Execution and Usage
+
+To train an agent, run `agent.py` with the name of the hyperparameter set you want to use.
+
+**Training:**
+```bash
+# Train using the 'lunarlander6' configuration
+python agent.py lunarlander6 --train
+```
+
+**Resuming Training:**
+```bash
+# Resume training from a saved checkpoint
+python agent.py lunarlander6 --train --resume
+```
+
+**Testing / Visualization:**
+```bash
+# Run the trained model and render the environment
+python agent.py lunarlander6
+```
+
+---
+
+## Implementation Summary
+
+The `hyperparameters.yml` file contains several pre-configured setups:
+
+1.  **`cartpole2`**:
+    -   **Goal**: Solves CartPole-v1.
+    -   **Setup**: Simple MLP (128 nodes), Standard DQN.
+    -   **Status**: Good baseline for testing code correctness.
+
+2.  **`lunarlander6` (Recommended for LunarLander)**:
+    -   **Goal**: optimized for LunarLander-v3.
+    -   **Setup**:
+        -   Uses **Stable Baselines 3** tuned hyperparameters.
+        -   **Double DQN** + **Dueling DQN** enabled.
+        -   `smoothloss` (Huber-like) for stability.
+        -   `gradient_clip_norm` to prevent exploding gradients.
+        -   Hard updates (`network_sync_rate: 250`).
+
+3.  **`breakoutroom5` (Recommended for Atari)**:
+    -   **Goal**: Solves BreakoutNoFrameskip-v4 using raw pixels.
+    -   **Setup**:
+        -   **CNN Architecture**: 3 Convolutional layers (Nature DQN style).
+        -   **Preprocessing**: Grayscale, Resize, Frame Stacking (handled by wrappers).
+        -   **Double DQN** + **Dueling DQN**.
+        -   `frameskip: 4` for efficiency.
+
+4.  **`breakoutroomRam`**:
+    -   **Goal**: Solves Breakout using RAM state instead of pixels.
+    -   **Setup**: MLP architecture, faster to train than CNN but can be harder to generalize.
+
+For detailed documentation on the code structure, refer to `agent.py` (Main loop), `dqn.py` (Neural Networks), and `experience_replay.py` (Buffer).

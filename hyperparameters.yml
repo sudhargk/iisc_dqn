@@ -1,4 +1,4 @@
-cartpole1:
+cartpole2:
   env_id: CartPole-v1
   replay_memory_size: 100000
   mini_batch_size: 64
@@ -11,20 +11,226 @@ cartpole1:
   stop_on_reward: 100000
   fc1_nodes: 128
   enable_double_dqn: False
+  enable_dueling_dqn: False
+  action_meanings: 
+    - "Push cart to left"
+    - "Push cart to right"
+lunarlander1:
+  env_id: LunarLander-v3
+  action_meanings:
+    - "Do Nothing"
+    - "Fire Left Orientation Engine"
+    - "Fire Main Engine"
+    - "Fire Right Orientation Engine"
+  env_make_params:
+    enable_wind: False
+    continuous: False
+  replay_memory_size: 100000
+  mini_batch_size: 128
+  epsilon_init: 1
+  epsilon_decay: 0.95
+  epsilon_min: 0.01
+  network_sync_rate: 100
+  learning_rate_a: 0.001
+  discount_factor_g: 0.99
+  stop_on_reward: 5000
+  fc1_nodes: 256
+  enable_double_dqn: True
   enable_dueling_dqn: True
-flappybird1:
-  env_id: FlappyBird-v0
+
+lunarlander2:
+  env_id: LunarLander-v3
+  action_meanings:
+    - "Do Nothing"
+    - "Fire Left Orientation Engine"
+    - "Fire Main Engine"
+    - "Fire Right Orientation Engine"
+  env_make_params:
+    enable_wind: False
+    continuous: False
+  replay_memory_size: 10000
+  mini_batch_size: 64
+  epsilon_init: 1
+  epsilon_decay: 0.95
+  epsilon_min: 0.01
+  epsilon_decay_interval: 2000
+  network_sync_rate: 50
+  learning_rate_a: 0.001
+  discount_factor_g: 0.99
+  stop_on_reward: 5000
+  fc1_nodes: [128, 64]
+  enable_double_dqn: False
+  enable_dueling_dqn: False
+
+lunarlander3:
+  env_id: LunarLander-v3
+  action_meanings:
+    - "Do Nothing"
+    - "Fire Left Orientation Engine"
+    - "Fire Main Engine"
+    - "Fire Right Orientation Engine"
+  env_make_params:
+    enable_wind: False
+    continuous: False
+  replay_memory_size: 10000
+  mini_batch_size: 64
+  epsilon_init: 1
+  epsilon_decay: 0.95
+  epsilon_min: 0.01
+  epsilon_decay_interval: 2000
+  network_sync_rate: 50
+  learning_rate_a: 0.1
+  learning_rate_decay: 0.95
+  learning_rate_decay_interval: 1000
+  discount_factor_g: 0.99
+  stop_on_reward: 5000
+  fc1_nodes: [128, 64, 32]
+  enable_double_dqn: True
+  enable_dueling_dqn: True
+
+lunarlander4:
+  env_id: LunarLander-v3
+  action_meanings:
+    - "Do Nothing"
+    - "Fire Left Orientation Engine"
+    - "Fire Main Engine"
+    - "Fire Right Orientation Engine"
+  env_make_params:
+    enable_wind: False
+    continuous: False
+  replay_memory_size: 100000
+  mini_batch_size: 64
+  epsilon_init: 1
+  epsilon_decay: 0.995
+  epsilon_min: 0.01
+  epsilon_decay_interval: 100
+  network_sync_rate: 1000
+  learning_rate_a: 0.001
+  learning_rate_decay: 0.95
+  learning_rate_decay_interval: 1000
+  discount_factor_g: 0.99
+  stop_on_reward: 5000
+  fc1_nodes: [256, 128]
+  enable_double_dqn: True
+  enable_dueling_dqn: True
+  loss_fn: huber
+
+
+lunarlander6:
+  env_id: LunarLander-v3
+  action_meanings:
+    - "Do Nothing"
+    - "Fire Left Orientation Engine"
+    - "Fire Main Engine"
+    - "Fire Right Orientation Engine"
+  env_make_params:
+    enable_wind: False
+    continuous: False
+  # === SB3 Zoo Tuned Hyperparameters ===
+  replay_memory_size: 50000
+  mini_batch_size: 128
+  learning_starts: 0 # Start learning immediately
+  epsilon_init: 1
+  epsilon_decay: 0.995 # Will reach ~0.1 after 500 episodes
+  epsilon_decay_interval: 1
+  epsilon_min: 0.01 # Lower exploration for better exploitation
+  network_sync_rate: 250 # Hard update every 250 steps
+  learning_rate_a: 0.00063
+  discount_factor_g: 0.99
+  stop_on_reward: 5000
+  fc1_nodes: [256, 256] # SB3 architecture
+  enable_double_dqn: True
+  enable_dueling_dqn: True
+  loss_fn: smoothloss
+  gradient_clip_norm: 10.0 # Standard SB3 value
+  soft_update: False # Hard updates as per SB3
+  train_every_n_steps: 4
+  gradient_steps: -1 # Train as many times as steps collected
+  max_episode_steps: 800 # Terminate hovering episodes early
+  save_policy: best_average # best_episode, best_average, or both
+  
+
+breakoutroom2:
+  env_id: ALE/Breakout-v5
+  env_make_params:
+    full_action_space: False
+    obs_type: ram
   replay_memory_size: 100000
   mini_batch_size: 32
   epsilon_init: 1
-  epsilon_decay: 0.99_99_5
-  epsilon_min: 0.05
-  network_sync_rate: 10
+  epsilon_decay: 0.9999
+  epsilon_min: 0.1
+  network_sync_rate: 1000
+  learning_rate_a: 0.00025
+  discount_factor_g: 0.99
+  stop_on_reward: 100000
+  fc1_nodes: [512, 256, 128]
+  enable_double_dqn: False
+  enable_dueling_dqn: False
+
+
+breakoutroomRam:
+  env_id: ALE/Breakout-v5
+  env_make_params:
+    full_action_space: False
+    obs_type: ram
+    frameskip: 1
+    repeat_action_probability: 0.25
+  auto_fire: True  # Automatically press FIRE on reset to start game
+  fc1_nodes: [256, 128]  # Deeper MLP for 128-dim input
+  replay_memory_size: 100000
+  mini_batch_size: 32
+  learning_starts: 50000  # Smaller warmup than pixel (no CNN to train)
+  epsilon_init: 1
+  epsilon_decay: 0.9999  # Slow decay over millions of steps
+  epsilon_decay_interval: 1000
+  epsilon_min: 0.01
+  network_sync_rate: 10000  # Standard Atari target update
   learning_rate_a: 0.0001
   discount_factor_g: 0.99
   stop_on_reward: 100000
-  fc1_nodes: 512
-  env_make_params:
-    use_lidar: False
+  train_every_n_steps: 4
+  gradient_steps: 1
   enable_double_dqn: True
   enable_dueling_dqn: True
+  loss_fn: smoothloss
+  gradient_clip_norm: 10.0
+  save_policy: best_average # best_episode, best_average, or both
+  exploration_action_probabilities: [0.1, 0.3, 0.3, 0.3] # Example: Bias towards RIGHT/LEFT
+  max_consecutive_actions: 10  # Prevent repeating same action >10 times during exploration
+  action_diversity_penalty: 0.05  # Penalty applied to reward when action repeats too much (0 = disabled)
+
+breakoutroom5:
+  env_id: BreakoutNoFrameskip-v4
+  env_make_params:
+    full_action_space: False
+    obs_type: rgb
+    frameskip: 4
+    repeat_action_probability: 0
+    restrict_actions: True
+  action_meanings:
+    - "Right"
+    - "Left"
+  conv_layers:
+    - [16, 8, 4] # Reduced filters from 32
+    - [32, 4, 2] # Reduced filters from 64
+    - [64, 3, 1]
+  fc_layers: [256]
+  fc1_nodes: [256]
+  learning_starts: 1000  # Reduced for faster feedback
+  replay_memory_size: 100000 # Increased for better stability
+  mini_batch_size: 128 # Increased for better gradient estimation
+  epsilon_init: 1
+  epsilon_decay: 0.995 # Faster decay
+  epsilon_decay_interval: 1 # Decay every episode
+  epsilon_min: 0.1
+  network_sync_rate: 200
+  learning_rate_a: 0.00025
+  discount_factor_g: 0.99
+  stop_on_reward: 100
+  loss_fn: smoothloss
+  save_policy: best_average # best_episode, best_average, or both
+  enable_double_dqn: True
+  enable_dueling_dqn: True
+  max_consecutive_actions: 5  
+  #exploration_action_probabilities: [0.0, 0.0, 0.5, 0.5] # Example: Bias towards RIGHT/LEFT

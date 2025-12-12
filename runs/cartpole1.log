@@ -1,30 +1,396 @@
-11-14 22:10:33: Training starting...
-11-14 22:10:35: New best reward 17.0 (-100.0%) at episode 0, saving model...
-11-14 22:10:35: New best reward 22.0 (+29.4%) at episode 1, saving model...
-11-14 22:10:35: New best reward 26.0 (+18.2%) at episode 5, saving model...
-11-14 22:10:35: New best reward 28.0 (+7.7%) at episode 8, saving model...
-11-14 22:10:35: New best reward 35.0 (+25.0%) at episode 10, saving model...
-11-14 22:10:35: New best reward 45.0 (+28.6%) at episode 22, saving model...
-11-14 22:10:35: New best reward 46.0 (+2.2%) at episode 49, saving model...
-11-14 22:10:35: New best reward 60.0 (+30.4%) at episode 62, saving model...
-11-14 22:10:36: New best reward 63.0 (+5.0%) at episode 217, saving model...
-11-14 22:10:36: New best reward 83.0 (+31.7%) at episode 232, saving model...
-11-14 22:10:38: New best reward 117.0 (+41.0%) at episode 663, saving model...
-11-14 22:10:40: New best reward 124.0 (+6.0%) at episode 959, saving model...
-11-14 22:10:45: New best reward 129.0 (+4.0%) at episode 1484, saving model...
-11-14 22:10:46: New best reward 149.0 (+15.5%) at episode 1550, saving model...
-11-14 22:10:48: New best reward 158.0 (+6.0%) at episode 1745, saving model...
-11-14 22:10:49: New best reward 194.0 (+22.8%) at episode 1810, saving model...
-11-14 22:10:49: New best reward 254.0 (+30.9%) at episode 1819, saving model...
-11-14 22:10:54: New best reward 260.0 (+2.4%) at episode 2146, saving model...
-11-14 22:10:54: New best reward 263.0 (+1.2%) at episode 2172, saving model...
-11-14 22:10:57: New best reward 402.0 (+52.9%) at episode 2317, saving model...
-11-14 22:11:00: New best reward 408.0 (+1.5%) at episode 2440, saving model...
-11-14 22:11:04: New best reward 700.0 (+71.6%) at episode 2558, saving model...
-11-14 22:11:19: New best reward 761.0 (+8.7%) at episode 2947, saving model...
-11-14 22:11:20: New best reward 1168.0 (+53.5%) at episode 2962, saving model...
-11-14 22:11:35: New best reward 1398.0 (+19.7%) at episode 3217, saving model...
-11-14 22:11:38: New best reward 1581.0 (+13.1%) at episode 3271, saving model...
-11-14 22:11:41: New best reward 1747.0 (+10.5%) at episode 3306, saving model...
-11-14 22:13:09: New best reward 5349.0 (+206.2%) at episode 4494, saving model...
-11-14 22:13:23: New best reward 100000.0 (+1769.5%) at episode 4512, saving model...
+12-11 23:50:21: Training starting...
+12-11 23:50:21: New best reward 12.0 (-100.0%) at episode 0, saving model...
+12-11 23:50:21: Episode 0 - Average Reward (last 50): 12.0, Best: 12.0, Epsilon: 1.0000
+12-11 23:50:21: New best reward 14.0 (+16.7%) at episode 1, saving model...
+12-11 23:50:21: New best reward 33.0 (+135.7%) at episode 2, saving model...
+12-11 23:50:23: Episode 10 - Average Reward (last 50): 18.1, Best: 33.0, Epsilon: 0.9965
+12-11 23:50:24: Episode 2370 - Average Reward (last 50): 210.3, Best: 533.0, Epsilon: 0.3061
+12-11 23:50:25: Episode 2380 - Average Reward (last 50): 207.0, Best: 533.0, Epsilon: 0.3046
+12-11 23:50:25: Episode 2390 - Average Reward (last 50): 209.5, Best: 533.0, Epsilon: 0.3031
+12-11 23:50:26: Episode 2400 - Average Reward (last 50): 210.9, Best: 533.0, Epsilon: 0.3016
+12-11 23:50:27: Episode 2410 - Average Reward (last 50): 220.4, Best: 533.0, Epsilon: 0.3001
+12-11 23:50:28: Episode 2420 - Average Reward (last 50): 216.3, Best: 533.0, Epsilon: 0.2986
+12-11 23:50:28: Episode 2430 - Average Reward (last 50): 218.1, Best: 533.0, Epsilon: 0.2971
+12-11 23:50:30: Episode 2440 - Average Reward (last 50): 208.2, Best: 533.0, Epsilon: 0.2956
+12-11 23:50:31: Episode 2450 - Average Reward (last 50): 209.6, Best: 533.0, Epsilon: 0.2941
+12-11 23:50:31: Episode 2460 - Average Reward (last 50): 206.8, Best: 533.0, Epsilon: 0.2926
+12-11 23:50:32: Episode 2470 - Average Reward (last 50): 204.5, Best: 533.0, Epsilon: 0.2912
+12-11 23:50:32: Episode 2480 - Average Reward (last 50): 208.4, Best: 533.0, Epsilon: 0.2897
+12-11 23:50:34: Episode 2490 - Average Reward (last 50): 213.2, Best: 533.0, Epsilon: 0.2883
+12-11 23:50:34: Episode 2500 - Average Reward (last 50): 201.0, Best: 533.0, Epsilon: 0.2868
+12-11 23:50:35: Episode 2510 - Average Reward (last 50): 201.5, Best: 533.0, Epsilon: 0.2854
+12-11 23:50:36: Episode 2520 - Average Reward (last 50): 201.9, Best: 533.0, Epsilon: 0.2840
+12-11 23:50:36: Episode 2530 - Average Reward (last 50): 199.3, Best: 533.0, Epsilon: 0.2826
+12-11 23:50:36: Episode 2540 - Average Reward (last 50): 194.5, Best: 533.0, Epsilon: 0.2812
+12-11 23:50:37: Episode 2550 - Average Reward (last 50): 207.9, Best: 533.0, Epsilon: 0.2798
+12-11 23:50:38: Episode 2560 - Average Reward (last 50): 207.7, Best: 533.0, Epsilon: 0.2784
+12-11 23:50:39: Episode 2570 - Average Reward (last 50): 208.3, Best: 533.0, Epsilon: 0.2770
+12-11 23:50:39: Episode 2580 - Average Reward (last 50): 204.3, Best: 533.0, Epsilon: 0.2756
+12-11 23:50:40: Episode 2590 - Average Reward (last 50): 201.8, Best: 533.0, Epsilon: 0.2742
+12-11 23:50:41: Episode 2600 - Average Reward (last 50): 187.3, Best: 533.0, Epsilon: 0.2729
+12-11 23:50:52: Episode 2610 - Average Reward (last 50): 178.8, Best: 533.0, Epsilon: 0.2715
+12-11 23:50:53: Episode 2620 - Average Reward (last 50): 172.1, Best: 533.0, Epsilon: 0.2701
+12-11 23:50:54: Episode 2630 - Average Reward (last 50): 177.5, Best: 533.0, Epsilon: 0.2688
+12-11 23:50:55: Episode 2640 - Average Reward (last 50): 180.4, Best: 533.0, Epsilon: 0.2674
+12-11 23:50:56: Episode 2650 - Average Reward (last 50): 188.4, Best: 533.0, Epsilon: 0.2661
+12-11 23:50:57: Episode 2660 - Average Reward (last 50): 198.0, Best: 533.0, Epsilon: 0.2648
+12-11 23:50:58: Episode 2670 - Average Reward (last 50): 205.6, Best: 533.0, Epsilon: 0.2635
+12-11 23:50:59: Episode 2680 - Average Reward (last 50): 202.4, Best: 533.0, Epsilon: 0.2622
+12-11 23:51:00: Episode 2690 - Average Reward (last 50): 193.7, Best: 533.0, Epsilon: 0.2608
+12-11 23:51:01: Episode 2700 - Average Reward (last 50): 195.6, Best: 533.0, Epsilon: 0.2595
+12-11 23:51:03: Episode 2710 - Average Reward (last 50): 191.4, Best: 533.0, Epsilon: 0.2582
+12-11 23:51:04: Episode 2720 - Average Reward (last 50): 181.5, Best: 533.0, Epsilon: 0.2570
+12-11 23:51:05: Episode 2730 - Average Reward (last 50): 180.7, Best: 533.0, Epsilon: 0.2557
+12-11 23:51:06: Episode 2740 - Average Reward (last 50): 192.6, Best: 533.0, Epsilon: 0.2544
+12-11 23:51:07: Episode 2750 - Average Reward (last 50): 191.9, Best: 533.0, Epsilon: 0.2531
+12-11 23:51:08: Episode 2760 - Average Reward (last 50): 191.8, Best: 533.0, Epsilon: 0.2519
+12-11 23:51:10: Episode 2770 - Average Reward (last 50): 206.7, Best: 533.0, Epsilon: 0.2506
+12-11 23:51:11: Episode 2780 - Average Reward (last 50): 210.4, Best: 533.0, Epsilon: 0.2494
+12-11 23:51:12: Episode 2790 - Average Reward (last 50): 209.4, Best: 533.0, Epsilon: 0.2481
+12-11 23:51:13: Episode 2800 - Average Reward (last 50): 204.9, Best: 533.0, Epsilon: 0.2469
+12-11 23:51:15: Episode 2810 - Average Reward (last 50): 204.5, Best: 533.0, Epsilon: 0.2456
+12-11 23:51:16: Episode 2820 - Average Reward (last 50): 198.4, Best: 533.0, Epsilon: 0.2444
+12-11 23:51:17: Episode 2830 - Average Reward (last 50): 199.1, Best: 533.0, Epsilon: 0.2432
+12-11 23:51:18: Episode 2840 - Average Reward (last 50): 197.4, Best: 533.0, Epsilon: 0.2420
+12-11 23:51:20: Episode 2850 - Average Reward (last 50): 198.1, Best: 533.0, Epsilon: 0.2408
+12-11 23:51:20: Episode 2860 - Average Reward (last 50): 194.4, Best: 533.0, Epsilon: 0.2396
+12-11 23:51:21: Episode 2870 - Average Reward (last 50): 190.7, Best: 533.0, Epsilon: 0.2384
+12-11 23:51:23: Episode 2880 - Average Reward (last 50): 191.1, Best: 533.0, Epsilon: 0.2372
+12-11 23:51:24: Episode 2890 - Average Reward (last 50): 185.6, Best: 533.0, Epsilon: 0.2360
+12-11 23:51:25: Episode 2900 - Average Reward (last 50): 178.8, Best: 533.0, Epsilon: 0.2348
+12-11 23:51:26: Episode 2910 - Average Reward (last 50): 183.9, Best: 533.0, Epsilon: 0.2337
+12-11 23:51:27: Episode 2920 - Average Reward (last 50): 186.1, Best: 533.0, Epsilon: 0.2325
+12-11 23:51:29: Episode 2930 - Average Reward (last 50): 190.0, Best: 533.0, Epsilon: 0.2313
+12-11 23:51:30: Episode 2940 - Average Reward (last 50): 197.3, Best: 533.0, Epsilon: 0.2302
+12-11 23:51:31: Episode 2950 - Average Reward (last 50): 206.8, Best: 533.0, Epsilon: 0.2290
+12-11 23:51:32: Episode 2960 - Average Reward (last 50): 206.3, Best: 533.0, Epsilon: 0.2279
+12-11 23:51:33: Episode 2970 - Average Reward (last 50): 199.3, Best: 533.0, Epsilon: 0.2268
+12-11 23:51:35: Episode 2980 - Average Reward (last 50): 193.0, Best: 533.0, Epsilon: 0.2256
+12-11 23:51:35: Episode 2990 - Average Reward (last 50): 187.6, Best: 533.0, Epsilon: 0.2245
+12-11 23:51:36: Episode 3000 - Average Reward (last 50): 185.8, Best: 533.0, Epsilon: 0.2234
+12-11 23:51:38: Episode 3010 - Average Reward (last 50): 190.6, Best: 533.0, Epsilon: 0.2223
+12-11 23:51:38: Episode 3020 - Average Reward (last 50): 191.3, Best: 533.0, Epsilon: 0.2212
+12-11 23:51:40: Episode 3030 - Average Reward (last 50): 192.1, Best: 533.0, Epsilon: 0.2201
+12-11 23:51:41: Episode 3040 - Average Reward (last 50): 200.3, Best: 533.0, Epsilon: 0.2190
+12-11 23:51:42: Episode 3050 - Average Reward (last 50): 198.8, Best: 533.0, Epsilon: 0.2179
+12-11 23:51:44: Episode 3060 - Average Reward (last 50): 194.2, Best: 533.0, Epsilon: 0.2168
+12-11 23:51:45: Episode 3070 - Average Reward (last 50): 196.8, Best: 533.0, Epsilon: 0.2157
+12-11 23:51:46: Episode 3080 - Average Reward (last 50): 187.6, Best: 533.0, Epsilon: 0.2146
+12-11 23:51:47: Episode 3090 - Average Reward (last 50): 180.6, Best: 533.0, Epsilon: 0.2135
+12-11 23:51:48: Episode 3100 - Average Reward (last 50): 171.9, Best: 533.0, Epsilon: 0.2125
+12-11 23:51:48: Episode 3110 - Average Reward (last 50): 160.5, Best: 533.0, Epsilon: 0.2114
+12-11 23:51:50: Episode 3120 - Average Reward (last 50): 151.9, Best: 533.0, Epsilon: 0.2104
+12-11 23:51:51: Episode 3130 - Average Reward (last 50): 152.3, Best: 533.0, Epsilon: 0.2093
+12-11 23:51:52: Episode 3140 - Average Reward (last 50): 145.7, Best: 533.0, Epsilon: 0.2083
+12-11 23:51:52: Episode 3150 - Average Reward (last 50): 147.5, Best: 533.0, Epsilon: 0.2072
+12-11 23:51:53: Episode 3160 - Average Reward (last 50): 150.9, Best: 533.0, Epsilon: 0.2062
+12-11 23:51:54: Episode 3170 - Average Reward (last 50): 156.5, Best: 533.0, Epsilon: 0.2052
+12-11 23:51:55: Episode 3180 - Average Reward (last 50): 156.5, Best: 533.0, Epsilon: 0.2042
+12-11 23:51:56: Episode 3190 - Average Reward (last 50): 160.3, Best: 533.0, Epsilon: 0.2031
+12-11 23:51:57: Episode 3200 - Average Reward (last 50): 177.7, Best: 533.0, Epsilon: 0.2021
+12-11 23:51:59: Episode 3210 - Average Reward (last 50): 195.9, Best: 533.0, Epsilon: 0.2011
+12-11 23:52:00: Episode 3220 - Average Reward (last 50): 209.0, Best: 533.0, Epsilon: 0.2001
+12-11 23:52:03: Episode 3230 - Average Reward (last 50): 235.5, Best: 533.0, Epsilon: 0.1991
+12-11 23:52:03: New best reward 542.0 (+1.7%) at episode 3231, saving model...
+12-11 23:52:05: Episode 3240 - Average Reward (last 50): 258.0, Best: 542.0, Epsilon: 0.1981
+12-11 23:52:06: Episode 3250 - Average Reward (last 50): 249.7, Best: 542.0, Epsilon: 0.1971
+12-11 23:52:07: Episode 3260 - Average Reward (last 50): 234.5, Best: 542.0, Epsilon: 0.1961
+12-11 23:52:09: Episode 3270 - Average Reward (last 50): 224.7, Best: 542.0, Epsilon: 0.1952
+12-11 23:52:10: Episode 3280 - Average Reward (last 50): 196.3, Best: 542.0, Epsilon: 0.1942
+12-11 23:52:11: Episode 3290 - Average Reward (last 50): 178.2, Best: 542.0, Epsilon: 0.1932
+12-11 23:52:13: Episode 3300 - Average Reward (last 50): 173.4, Best: 542.0, Epsilon: 0.1923
+12-11 23:52:14: Episode 3310 - Average Reward (last 50): 177.3, Best: 542.0, Epsilon: 0.1913
+12-11 23:52:15: Episode 3320 - Average Reward (last 50): 180.1, Best: 542.0, Epsilon: 0.1903
+12-11 23:52:16: Episode 3330 - Average Reward (last 50): 203.4, Best: 542.0, Epsilon: 0.1894
+12-11 23:52:18: Episode 3340 - Average Reward (last 50): 205.6, Best: 542.0, Epsilon: 0.1885
+12-11 23:52:19: Episode 3350 - Average Reward (last 50): 212.4, Best: 542.0, Epsilon: 0.1875
+12-11 23:52:20: Episode 3360 - Average Reward (last 50): 210.6, Best: 542.0, Epsilon: 0.1866
+12-11 23:52:22: Episode 3370 - Average Reward (last 50): 213.6, Best: 542.0, Epsilon: 0.1856
+12-11 23:52:24: Episode 3380 - Average Reward (last 50): 204.7, Best: 542.0, Epsilon: 0.1847
+12-11 23:52:26: Episode 3390 - Average Reward (last 50): 212.0, Best: 542.0, Epsilon: 0.1838
+12-11 23:52:27: Episode 3400 - Average Reward (last 50): 219.2, Best: 542.0, Epsilon: 0.1829
+12-11 23:52:29: Episode 3410 - Average Reward (last 50): 228.4, Best: 542.0, Epsilon: 0.1820
+12-11 23:52:30: Episode 3420 - Average Reward (last 50): 232.2, Best: 542.0, Epsilon: 0.1811
+12-11 23:52:31: Episode 3430 - Average Reward (last 50): 237.6, Best: 542.0, Epsilon: 0.1802
+12-11 23:52:32: Episode 3440 - Average Reward (last 50): 236.6, Best: 542.0, Epsilon: 0.1793
+12-11 23:52:34: Episode 3450 - Average Reward (last 50): 232.6, Best: 542.0, Epsilon: 0.1784
+12-11 23:52:35: Episode 3460 - Average Reward (last 50): 240.1, Best: 542.0, Epsilon: 0.1775
+12-11 23:52:38: New best reward 590.0 (+8.9%) at episode 3468, saving model...
+12-11 23:52:39: Episode 3470 - Average Reward (last 50): 255.6, Best: 590.0, Epsilon: 0.1766
+12-11 23:52:40: Episode 3480 - Average Reward (last 50): 263.5, Best: 590.0, Epsilon: 0.1757
+12-11 23:52:41: Episode 3490 - Average Reward (last 50): 258.3, Best: 590.0, Epsilon: 0.1748
+12-11 23:52:43: Episode 3500 - Average Reward (last 50): 263.3, Best: 590.0, Epsilon: 0.1740
+12-11 23:52:44: Episode 3510 - Average Reward (last 50): 260.1, Best: 590.0, Epsilon: 0.1731
+12-11 23:52:45: Episode 3520 - Average Reward (last 50): 249.5, Best: 590.0, Epsilon: 0.1722
+12-11 23:52:46: Episode 3530 - Average Reward (last 50): 243.9, Best: 590.0, Epsilon: 0.1714
+12-11 23:52:47: Episode 3540 - Average Reward (last 50): 252.3, Best: 590.0, Epsilon: 0.1705
+12-11 23:52:49: Episode 3550 - Average Reward (last 50): 254.5, Best: 590.0, Epsilon: 0.1697
+12-11 23:52:49: Episode 3560 - Average Reward (last 50): 249.7, Best: 590.0, Epsilon: 0.1688
+12-11 23:52:52: Episode 3570 - Average Reward (last 50): 249.2, Best: 590.0, Epsilon: 0.1680
+12-11 23:52:54: Episode 3580 - Average Reward (last 50): 241.6, Best: 590.0, Epsilon: 0.1671
+12-11 23:52:55: Episode 3590 - Average Reward (last 50): 237.3, Best: 590.0, Epsilon: 0.1663
+12-11 23:52:56: Episode 3600 - Average Reward (last 50): 228.0, Best: 590.0, Epsilon: 0.1655
+12-11 23:52:58: Episode 3610 - Average Reward (last 50): 227.1, Best: 590.0, Epsilon: 0.1646
+12-11 23:52:59: Episode 3620 - Average Reward (last 50): 219.0, Best: 590.0, Epsilon: 0.1638
+12-11 23:53:01: Episode 3630 - Average Reward (last 50): 217.6, Best: 590.0, Epsilon: 0.1630
+12-11 23:53:02: Episode 3640 - Average Reward (last 50): 211.3, Best: 590.0, Epsilon: 0.1622
+12-11 23:53:03: Episode 3650 - Average Reward (last 50): 207.6, Best: 590.0, Epsilon: 0.1614
+12-11 23:53:04: Episode 3660 - Average Reward (last 50): 203.1, Best: 590.0, Epsilon: 0.1606
+12-11 23:53:06: Episode 3670 - Average Reward (last 50): 204.2, Best: 590.0, Epsilon: 0.1598
+12-11 23:53:07: Episode 3680 - Average Reward (last 50): 207.7, Best: 590.0, Epsilon: 0.1590
+12-11 23:53:08: Episode 3690 - Average Reward (last 50): 215.3, Best: 590.0, Epsilon: 0.1582
+12-11 23:53:10: Episode 3700 - Average Reward (last 50): 217.8, Best: 590.0, Epsilon: 0.1574
+12-11 23:53:11: Episode 3710 - Average Reward (last 50): 218.6, Best: 590.0, Epsilon: 0.1566
+12-11 23:53:12: Episode 3720 - Average Reward (last 50): 216.8, Best: 590.0, Epsilon: 0.1558
+12-11 23:53:14: Episode 3730 - Average Reward (last 50): 214.5, Best: 590.0, Epsilon: 0.1551
+12-11 23:53:15: Episode 3740 - Average Reward (last 50): 206.5, Best: 590.0, Epsilon: 0.1543
+12-11 23:53:16: Episode 3750 - Average Reward (last 50): 208.1, Best: 590.0, Epsilon: 0.1535
+12-11 23:53:18: Episode 3760 - Average Reward (last 50): 210.6, Best: 590.0, Epsilon: 0.1527
+12-11 23:53:19: Episode 3770 - Average Reward (last 50): 213.9, Best: 590.0, Epsilon: 0.1520
+12-11 23:53:21: Episode 3780 - Average Reward (last 50): 215.2, Best: 590.0, Epsilon: 0.1512
+12-11 23:53:22: Episode 3790 - Average Reward (last 50): 219.7, Best: 590.0, Epsilon: 0.1505
+12-11 23:53:23: Episode 3800 - Average Reward (last 50): 219.5, Best: 590.0, Epsilon: 0.1497
+12-11 23:53:25: Episode 3810 - Average Reward (last 50): 221.9, Best: 590.0, Epsilon: 0.1490
+12-11 23:53:27: Episode 3820 - Average Reward (last 50): 221.0, Best: 590.0, Epsilon: 0.1482
+12-11 23:53:28: Episode 3830 - Average Reward (last 50): 214.7, Best: 590.0, Epsilon: 0.1475
+12-11 23:53:30: Episode 3840 - Average Reward (last 50): 214.6, Best: 590.0, Epsilon: 0.1468
+12-11 23:53:31: Episode 3850 - Average Reward (last 50): 217.6, Best: 590.0, Epsilon: 0.1460
+12-11 23:53:33: Episode 3860 - Average Reward (last 50): 219.5, Best: 590.0, Epsilon: 0.1453
+12-11 23:53:34: Episode 3870 - Average Reward (last 50): 218.7, Best: 590.0, Epsilon: 0.1446
+12-11 23:53:35: Episode 3880 - Average Reward (last 50): 221.2, Best: 590.0, Epsilon: 0.1438
+12-11 23:53:36: Episode 3890 - Average Reward (last 50): 219.9, Best: 590.0, Epsilon: 0.1431
+12-11 23:53:38: Episode 3900 - Average Reward (last 50): 220.1, Best: 590.0, Epsilon: 0.1424
+12-11 23:53:39: Episode 3910 - Average Reward (last 50): 215.9, Best: 590.0, Epsilon: 0.1417
+12-11 23:53:41: Episode 3920 - Average Reward (last 50): 219.4, Best: 590.0, Epsilon: 0.1410
+12-11 23:53:42: Episode 3930 - Average Reward (last 50): 222.9, Best: 590.0, Epsilon: 0.1403
+12-11 23:53:43: Episode 3940 - Average Reward (last 50): 225.8, Best: 590.0, Epsilon: 0.1396
+12-11 23:53:44: Episode 3950 - Average Reward (last 50): 225.6, Best: 590.0, Epsilon: 0.1389
+12-11 23:53:46: Episode 3960 - Average Reward (last 50): 227.5, Best: 590.0, Epsilon: 0.1382
+12-11 23:53:47: Episode 3970 - Average Reward (last 50): 224.9, Best: 590.0, Epsilon: 0.1375
+12-11 23:53:48: Episode 3980 - Average Reward (last 50): 224.6, Best: 590.0, Epsilon: 0.1368
+12-11 23:53:50: Episode 3990 - Average Reward (last 50): 223.5, Best: 590.0, Epsilon: 0.1361
+12-11 23:53:52: Episode 4000 - Average Reward (last 50): 223.0, Best: 590.0, Epsilon: 0.1355
+12-11 23:53:53: Episode 4010 - Average Reward (last 50): 223.5, Best: 590.0, Epsilon: 0.1348
+12-11 23:53:55: Episode 4020 - Average Reward (last 50): 220.0, Best: 590.0, Epsilon: 0.1341
+12-11 23:53:56: Episode 4030 - Average Reward (last 50): 214.7, Best: 590.0, Epsilon: 0.1335
+12-11 23:53:58: Episode 4040 - Average Reward (last 50): 213.4, Best: 590.0, Epsilon: 0.1328
+12-11 23:53:59: Episode 4050 - Average Reward (last 50): 213.2, Best: 590.0, Epsilon: 0.1321
+12-11 23:54:01: Episode 4060 - Average Reward (last 50): 207.5, Best: 590.0, Epsilon: 0.1315
+12-11 23:54:02: Episode 4070 - Average Reward (last 50): 210.3, Best: 590.0, Epsilon: 0.1308
+12-11 23:54:04: Episode 4080 - Average Reward (last 50): 214.4, Best: 590.0, Epsilon: 0.1302
+12-11 23:54:05: Episode 4090 - Average Reward (last 50): 217.1, Best: 590.0, Epsilon: 0.1295
+12-11 23:54:06: Episode 4100 - Average Reward (last 50): 211.5, Best: 590.0, Epsilon: 0.1289
+12-11 23:54:08: Episode 4110 - Average Reward (last 50): 215.6, Best: 590.0, Epsilon: 0.1282
+12-11 23:54:09: Episode 4120 - Average Reward (last 50): 215.5, Best: 590.0, Epsilon: 0.1276
+12-11 23:54:11: Episode 4130 - Average Reward (last 50): 216.7, Best: 590.0, Epsilon: 0.1269
+12-11 23:54:12: Episode 4140 - Average Reward (last 50): 214.8, Best: 590.0, Epsilon: 0.1263
+12-11 23:54:14: Episode 4150 - Average Reward (last 50): 215.0, Best: 590.0, Epsilon: 0.1257
+12-11 23:54:16: Episode 4160 - Average Reward (last 50): 214.2, Best: 590.0, Epsilon: 0.1251
+12-11 23:54:18: Episode 4170 - Average Reward (last 50): 213.3, Best: 590.0, Epsilon: 0.1244
+12-11 23:54:19: Episode 4180 - Average Reward (last 50): 212.2, Best: 590.0, Epsilon: 0.1238
+12-11 23:54:20: Episode 4190 - Average Reward (last 50): 212.3, Best: 590.0, Epsilon: 0.1232
+12-11 23:54:21: Episode 4200 - Average Reward (last 50): 213.0, Best: 590.0, Epsilon: 0.1226
+12-11 23:54:22: Episode 4210 - Average Reward (last 50): 213.5, Best: 590.0, Epsilon: 0.1220
+12-11 23:54:24: Episode 4220 - Average Reward (last 50): 215.1, Best: 590.0, Epsilon: 0.1214
+12-11 23:54:25: Episode 4230 - Average Reward (last 50): 214.8, Best: 590.0, Epsilon: 0.1208
+12-11 23:54:26: Episode 4240 - Average Reward (last 50): 214.2, Best: 590.0, Epsilon: 0.1201
+12-11 23:54:28: Episode 4250 - Average Reward (last 50): 217.5, Best: 590.0, Epsilon: 0.1195
+12-11 23:54:31: Episode 4260 - Average Reward (last 50): 212.6, Best: 590.0, Epsilon: 0.1190
+12-11 23:54:32: Episode 4270 - Average Reward (last 50): 213.1, Best: 590.0, Epsilon: 0.1184
+12-11 23:54:34: Episode 4280 - Average Reward (last 50): 215.3, Best: 590.0, Epsilon: 0.1178
+12-11 23:54:35: Episode 4290 - Average Reward (last 50): 214.4, Best: 590.0, Epsilon: 0.1172
+12-11 23:54:37: Episode 4300 - Average Reward (last 50): 216.3, Best: 590.0, Epsilon: 0.1166
+12-11 23:54:39: Episode 4310 - Average Reward (last 50): 221.6, Best: 590.0, Epsilon: 0.1160
+12-11 23:54:41: Episode 4320 - Average Reward (last 50): 221.6, Best: 590.0, Epsilon: 0.1154
+12-11 23:54:42: Episode 4330 - Average Reward (last 50): 220.0, Best: 590.0, Epsilon: 0.1149
+12-11 23:54:45: Episode 4340 - Average Reward (last 50): 221.2, Best: 590.0, Epsilon: 0.1143
+12-11 23:54:46: Episode 4350 - Average Reward (last 50): 220.6, Best: 590.0, Epsilon: 0.1137
+12-11 23:54:48: Episode 4360 - Average Reward (last 50): 220.4, Best: 590.0, Epsilon: 0.1131
+12-11 23:54:50: Episode 4370 - Average Reward (last 50): 218.9, Best: 590.0, Epsilon: 0.1126
+12-11 23:54:52: Episode 4380 - Average Reward (last 50): 220.3, Best: 590.0, Epsilon: 0.1120
+12-11 23:54:54: Episode 4390 - Average Reward (last 50): 220.1, Best: 590.0, Epsilon: 0.1115
+12-11 23:54:55: Episode 4400 - Average Reward (last 50): 219.1, Best: 590.0, Epsilon: 0.1109
+12-11 23:54:57: Episode 4410 - Average Reward (last 50): 219.5, Best: 590.0, Epsilon: 0.1104
+12-11 23:54:58: Episode 4420 - Average Reward (last 50): 219.7, Best: 590.0, Epsilon: 0.1098
+12-11 23:55:00: Episode 4430 - Average Reward (last 50): 220.3, Best: 590.0, Epsilon: 0.1093
+12-11 23:55:02: Episode 4440 - Average Reward (last 50): 220.3, Best: 590.0, Epsilon: 0.1087
+12-11 23:55:04: Episode 4450 - Average Reward (last 50): 221.4, Best: 590.0, Epsilon: 0.1082
+12-11 23:55:06: Episode 4460 - Average Reward (last 50): 216.9, Best: 590.0, Epsilon: 0.1076
+12-11 23:55:07: Episode 4470 - Average Reward (last 50): 218.9, Best: 590.0, Epsilon: 0.1071
+12-11 23:55:10: Episode 4480 - Average Reward (last 50): 217.3, Best: 590.0, Epsilon: 0.1066
+12-11 23:55:12: Episode 4490 - Average Reward (last 50): 218.7, Best: 590.0, Epsilon: 0.1060
+12-11 23:55:14: Episode 4500 - Average Reward (last 50): 219.3, Best: 590.0, Epsilon: 0.1055
+12-11 23:55:15: Episode 4510 - Average Reward (last 50): 223.4, Best: 590.0, Epsilon: 0.1050
+12-11 23:55:16: Episode 4520 - Average Reward (last 50): 222.4, Best: 590.0, Epsilon: 0.1044
+12-11 23:55:18: Episode 4530 - Average Reward (last 50): 222.4, Best: 590.0, Epsilon: 0.1039
+12-11 23:55:20: Episode 4540 - Average Reward (last 50): 222.7, Best: 590.0, Epsilon: 0.1034
+12-11 23:55:22: Episode 4550 - Average Reward (last 50): 223.7, Best: 590.0, Epsilon: 0.1029
+12-11 23:55:24: Episode 4560 - Average Reward (last 50): 225.4, Best: 590.0, Epsilon: 0.1024
+12-11 23:55:26: Episode 4570 - Average Reward (last 50): 227.0, Best: 590.0, Epsilon: 0.1019
+12-11 23:55:28: Episode 4580 - Average Reward (last 50): 223.9, Best: 590.0, Epsilon: 0.1014
+12-11 23:55:29: Episode 4590 - Average Reward (last 50): 223.9, Best: 590.0, Epsilon: 0.1009
+12-11 23:55:31: Episode 4600 - Average Reward (last 50): 222.4, Best: 590.0, Epsilon: 0.1004
+12-11 23:55:32: Episode 4610 - Average Reward (last 50): 223.1, Best: 590.0, Epsilon: 0.0999
+12-11 23:55:34: Episode 4620 - Average Reward (last 50): 222.1, Best: 590.0, Epsilon: 0.0994
+12-11 23:55:36: Episode 4630 - Average Reward (last 50): 226.6, Best: 590.0, Epsilon: 0.0989
+12-11 23:55:37: Episode 4640 - Average Reward (last 50): 226.8, Best: 590.0, Epsilon: 0.0984
+12-11 23:55:39: Episode 4650 - Average Reward (last 50): 228.8, Best: 590.0, Epsilon: 0.0979
+12-11 23:55:40: Episode 4660 - Average Reward (last 50): 226.5, Best: 590.0, Epsilon: 0.0974
+12-11 23:55:42: Episode 4670 - Average Reward (last 50): 223.9, Best: 590.0, Epsilon: 0.0969
+12-11 23:55:45: Episode 4680 - Average Reward (last 50): 225.5, Best: 590.0, Epsilon: 0.0964
+12-11 23:55:46: Episode 4690 - Average Reward (last 50): 225.2, Best: 590.0, Epsilon: 0.0959
+12-11 23:55:47: Episode 4700 - Average Reward (last 50): 223.6, Best: 590.0, Epsilon: 0.0955
+12-11 23:55:48: Episode 4710 - Average Reward (last 50): 225.2, Best: 590.0, Epsilon: 0.0950
+12-11 23:55:50: Episode 4720 - Average Reward (last 50): 228.3, Best: 590.0, Epsilon: 0.0945
+12-11 23:55:52: Episode 4730 - Average Reward (last 50): 222.4, Best: 590.0, Epsilon: 0.0940
+12-11 23:55:53: Episode 4740 - Average Reward (last 50): 222.8, Best: 590.0, Epsilon: 0.0936
+12-11 23:55:54: Episode 4750 - Average Reward (last 50): 225.6, Best: 590.0, Epsilon: 0.0931
+12-11 23:55:55: Episode 4760 - Average Reward (last 50): 227.0, Best: 590.0, Epsilon: 0.0926
+12-11 23:55:55: Episode 4770 - Average Reward (last 50): 230.2, Best: 590.0, Epsilon: 0.0922
+12-11 23:55:56: Episode 4780 - Average Reward (last 50): 236.5, Best: 590.0, Epsilon: 0.0917
+12-11 23:55:57: Episode 4790 - Average Reward (last 50): 233.6, Best: 590.0, Epsilon: 0.0913
+12-11 23:55:58: Episode 4800 - Average Reward (last 50): 232.7, Best: 590.0, Epsilon: 0.0908
+12-11 23:55:59: Episode 4810 - Average Reward (last 50): 228.9, Best: 590.0, Epsilon: 0.0903
+12-11 23:56:00: Episode 4820 - Average Reward (last 50): 227.8, Best: 590.0, Epsilon: 0.0899
+12-11 23:56:01: Episode 4830 - Average Reward (last 50): 225.0, Best: 590.0, Epsilon: 0.0894
+12-11 23:56:01: Episode 4840 - Average Reward (last 50): 231.1, Best: 590.0, Epsilon: 0.0890
+12-11 23:56:03: Episode 4850 - Average Reward (last 50): 230.8, Best: 590.0, Epsilon: 0.0886
+12-11 23:56:04: Episode 4860 - Average Reward (last 50): 231.0, Best: 590.0, Epsilon: 0.0881
+12-11 23:56:05: Episode 4870 - Average Reward (last 50): 230.8, Best: 590.0, Epsilon: 0.0877
+12-11 23:56:06: Episode 4880 - Average Reward (last 50): 234.1, Best: 590.0, Epsilon: 0.0872
+12-11 23:56:06: Episode 4890 - Average Reward (last 50): 232.2, Best: 590.0, Epsilon: 0.0868
+12-11 23:56:07: Episode 4900 - Average Reward (last 50): 229.7, Best: 590.0, Epsilon: 0.0864
+12-11 23:56:09: Episode 4910 - Average Reward (last 50): 233.7, Best: 590.0, Epsilon: 0.0859
+12-11 23:56:10: Episode 4920 - Average Reward (last 50): 235.0, Best: 590.0, Epsilon: 0.0855
+12-11 23:56:11: Episode 4930 - Average Reward (last 50): 235.8, Best: 590.0, Epsilon: 0.0851
+12-11 23:56:12: Episode 4940 - Average Reward (last 50): 238.2, Best: 590.0, Epsilon: 0.0847
+12-11 23:56:13: Episode 4950 - Average Reward (last 50): 242.1, Best: 590.0, Epsilon: 0.0842
+12-11 23:56:14: Episode 4960 - Average Reward (last 50): 242.2, Best: 590.0, Epsilon: 0.0838
+12-11 23:56:15: Episode 4970 - Average Reward (last 50): 243.8, Best: 590.0, Epsilon: 0.0834
+12-11 23:56:16: Episode 4980 - Average Reward (last 50): 244.7, Best: 590.0, Epsilon: 0.0830
+12-11 23:56:17: Episode 4990 - Average Reward (last 50): 245.1, Best: 590.0, Epsilon: 0.0826
+12-11 23:56:19: Episode 5000 - Average Reward (last 50): 246.1, Best: 590.0, Epsilon: 0.0822
+12-11 23:56:20: Episode 5010 - Average Reward (last 50): 248.2, Best: 590.0, Epsilon: 0.0817
+12-11 23:56:21: Episode 5020 - Average Reward (last 50): 247.6, Best: 590.0, Epsilon: 0.0813
+12-11 23:56:21: Episode 5030 - Average Reward (last 50): 242.7, Best: 590.0, Epsilon: 0.0809
+12-11 23:56:22: Episode 5040 - Average Reward (last 50): 240.9, Best: 590.0, Epsilon: 0.0805
+12-11 23:56:24: Episode 5050 - Average Reward (last 50): 241.4, Best: 590.0, Epsilon: 0.0801
+12-11 23:56:25: Episode 5060 - Average Reward (last 50): 239.5, Best: 590.0, Epsilon: 0.0797
+12-11 23:56:26: Episode 5070 - Average Reward (last 50): 239.3, Best: 590.0, Epsilon: 0.0793
+12-11 23:56:29: Episode 5080 - Average Reward (last 50): 245.6, Best: 590.0, Epsilon: 0.0789
+12-11 23:56:30: Episode 5090 - Average Reward (last 50): 247.3, Best: 590.0, Epsilon: 0.0785
+12-11 23:56:30: Episode 5100 - Average Reward (last 50): 248.3, Best: 590.0, Epsilon: 0.0781
+12-11 23:56:31: Episode 5110 - Average Reward (last 50): 250.5, Best: 590.0, Epsilon: 0.0778
+12-11 23:56:32: Episode 5120 - Average Reward (last 50): 252.0, Best: 590.0, Epsilon: 0.0774
+12-11 23:56:32: Episode 5130 - Average Reward (last 50): 251.4, Best: 590.0, Epsilon: 0.0770
+12-11 23:56:33: Episode 5140 - Average Reward (last 50): 253.2, Best: 590.0, Epsilon: 0.0766
+12-11 23:56:35: Episode 5150 - Average Reward (last 50): 253.8, Best: 590.0, Epsilon: 0.0762
+12-11 23:56:37: Episode 5160 - Average Reward (last 50): 256.6, Best: 590.0, Epsilon: 0.0758
+12-11 23:56:39: Episode 5170 - Average Reward (last 50): 257.4, Best: 590.0, Epsilon: 0.0755
+12-11 23:56:41: Episode 5180 - Average Reward (last 50): 259.0, Best: 590.0, Epsilon: 0.0751
+12-11 23:56:42: Episode 5190 - Average Reward (last 50): 257.1, Best: 590.0, Epsilon: 0.0747
+12-11 23:56:44: Episode 5200 - Average Reward (last 50): 257.9, Best: 590.0, Epsilon: 0.0743
+12-11 23:56:45: Episode 5210 - Average Reward (last 50): 257.3, Best: 590.0, Epsilon: 0.0740
+12-11 23:56:46: Episode 5220 - Average Reward (last 50): 257.3, Best: 590.0, Epsilon: 0.0736
+12-11 23:56:47: Episode 5230 - Average Reward (last 50): 258.1, Best: 590.0, Epsilon: 0.0732
+12-11 23:56:48: Episode 5240 - Average Reward (last 50): 261.1, Best: 590.0, Epsilon: 0.0729
+12-11 23:56:49: Episode 5250 - Average Reward (last 50): 264.0, Best: 590.0, Epsilon: 0.0725
+12-11 23:56:51: Episode 5260 - Average Reward (last 50): 265.4, Best: 590.0, Epsilon: 0.0721
+12-11 23:56:52: Episode 5270 - Average Reward (last 50): 267.9, Best: 590.0, Epsilon: 0.0718
+12-11 23:56:54: Episode 5280 - Average Reward (last 50): 269.9, Best: 590.0, Epsilon: 0.0714
+12-11 23:56:55: Episode 5290 - Average Reward (last 50): 272.3, Best: 590.0, Epsilon: 0.0711
+12-11 23:56:56: Episode 5300 - Average Reward (last 50): 269.2, Best: 590.0, Epsilon: 0.0707
+12-11 23:56:58: Episode 5310 - Average Reward (last 50): 270.3, Best: 590.0, Epsilon: 0.0704
+12-11 23:56:59: Episode 5320 - Average Reward (last 50): 271.0, Best: 590.0, Epsilon: 0.0700
+12-11 23:57:02: Episode 5330 - Average Reward (last 50): 271.4, Best: 590.0, Epsilon: 0.0697
+12-11 23:57:03: Episode 5340 - Average Reward (last 50): 270.8, Best: 590.0, Epsilon: 0.0693
+12-11 23:57:05: Episode 5350 - Average Reward (last 50): 275.8, Best: 590.0, Epsilon: 0.0690
+12-11 23:57:08: Episode 5360 - Average Reward (last 50): 276.2, Best: 590.0, Epsilon: 0.0686
+12-11 23:57:09: Episode 5370 - Average Reward (last 50): 279.1, Best: 590.0, Epsilon: 0.0683
+12-11 23:57:10: Episode 5380 - Average Reward (last 50): 278.6, Best: 590.0, Epsilon: 0.0679
+12-11 23:57:11: Episode 5390 - Average Reward (last 50): 280.9, Best: 590.0, Epsilon: 0.0676
+12-11 23:57:16: Episode 5400 - Average Reward (last 50): 280.1, Best: 590.0, Epsilon: 0.0673
+12-11 23:57:18: Episode 5410 - Average Reward (last 50): 282.3, Best: 590.0, Epsilon: 0.0669
+12-11 23:57:19: Episode 5420 - Average Reward (last 50): 283.0, Best: 590.0, Epsilon: 0.0666
+12-11 23:57:21: Episode 5430 - Average Reward (last 50): 286.8, Best: 590.0, Epsilon: 0.0663
+12-11 23:57:23: Episode 5440 - Average Reward (last 50): 289.2, Best: 590.0, Epsilon: 0.0659
+12-11 23:57:24: Episode 5450 - Average Reward (last 50): 292.4, Best: 590.0, Epsilon: 0.0656
+12-11 23:57:25: Episode 5460 - Average Reward (last 50): 292.5, Best: 590.0, Epsilon: 0.0653
+12-11 23:57:26: Episode 5470 - Average Reward (last 50): 292.2, Best: 590.0, Epsilon: 0.0649
+12-11 23:57:28: Episode 5480 - Average Reward (last 50): 295.2, Best: 590.0, Epsilon: 0.0646
+12-11 23:57:29: Episode 5490 - Average Reward (last 50): 299.7, Best: 590.0, Epsilon: 0.0643
+12-11 23:57:31: Episode 5500 - Average Reward (last 50): 295.4, Best: 590.0, Epsilon: 0.0640
+12-11 23:57:33: Episode 5510 - Average Reward (last 50): 302.5, Best: 590.0, Epsilon: 0.0637
+12-11 23:57:36: Episode 5520 - Average Reward (last 50): 306.3, Best: 590.0, Epsilon: 0.0633
+12-11 23:57:38: Episode 5530 - Average Reward (last 50): 310.2, Best: 590.0, Epsilon: 0.0630
+12-11 23:57:39: Episode 5540 - Average Reward (last 50): 305.0, Best: 590.0, Epsilon: 0.0627
+12-11 23:57:41: Episode 5550 - Average Reward (last 50): 312.6, Best: 590.0, Epsilon: 0.0624
+12-11 23:57:42: Episode 5560 - Average Reward (last 50): 310.5, Best: 590.0, Epsilon: 0.0621
+12-11 23:57:43: Episode 5570 - Average Reward (last 50): 311.5, Best: 590.0, Epsilon: 0.0618
+12-11 23:57:45: Episode 5580 - Average Reward (last 50): 309.5, Best: 590.0, Epsilon: 0.0615
+12-11 23:57:46: Episode 5590 - Average Reward (last 50): 313.8, Best: 590.0, Epsilon: 0.0612
+12-11 23:57:47: Episode 5600 - Average Reward (last 50): 313.1, Best: 590.0, Epsilon: 0.0609
+12-11 23:57:49: Episode 5610 - Average Reward (last 50): 314.7, Best: 590.0, Epsilon: 0.0606
+12-11 23:57:50: Episode 5620 - Average Reward (last 50): 315.1, Best: 590.0, Epsilon: 0.0603
+12-11 23:57:51: Episode 5630 - Average Reward (last 50): 314.6, Best: 590.0, Epsilon: 0.0600
+12-11 23:57:53: Episode 5640 - Average Reward (last 50): 316.8, Best: 590.0, Epsilon: 0.0597
+12-11 23:57:54: Episode 5650 - Average Reward (last 50): 319.4, Best: 590.0, Epsilon: 0.0594
+12-11 23:57:56: Episode 5660 - Average Reward (last 50): 322.4, Best: 590.0, Epsilon: 0.0591
+12-11 23:57:58: Episode 5670 - Average Reward (last 50): 326.6, Best: 590.0, Epsilon: 0.0588
+12-11 23:57:59: Episode 5680 - Average Reward (last 50): 325.9, Best: 590.0, Epsilon: 0.0585
+12-11 23:58:01: Episode 5690 - Average Reward (last 50): 326.3, Best: 590.0, Epsilon: 0.0582
+12-11 23:58:02: Episode 5700 - Average Reward (last 50): 320.8, Best: 590.0, Epsilon: 0.0579
+12-11 23:58:04: Episode 5710 - Average Reward (last 50): 321.3, Best: 590.0, Epsilon: 0.0576
+12-11 23:58:06: Episode 5720 - Average Reward (last 50): 319.1, Best: 590.0, Epsilon: 0.0573
+12-11 23:58:09: Episode 5730 - Average Reward (last 50): 322.1, Best: 590.0, Epsilon: 0.0570
+12-11 23:58:11: Episode 5740 - Average Reward (last 50): 321.7, Best: 590.0, Epsilon: 0.0567
+12-11 23:58:13: Episode 5750 - Average Reward (last 50): 331.6, Best: 590.0, Epsilon: 0.0565
+12-11 23:58:15: Episode 5760 - Average Reward (last 50): 330.4, Best: 590.0, Epsilon: 0.0562
+12-11 23:58:17: Episode 5770 - Average Reward (last 50): 331.4, Best: 590.0, Epsilon: 0.0559
+12-11 23:58:18: Episode 5780 - Average Reward (last 50): 332.6, Best: 590.0, Epsilon: 0.0556
+12-11 23:58:20: Episode 5790 - Average Reward (last 50): 338.5, Best: 590.0, Epsilon: 0.0553
+12-11 23:58:21: Episode 5800 - Average Reward (last 50): 340.6, Best: 590.0, Epsilon: 0.0551
+12-11 23:58:23: Episode 5810 - Average Reward (last 50): 351.6, Best: 590.0, Epsilon: 0.0548
+12-11 23:58:25: Episode 5820 - Average Reward (last 50): 355.4, Best: 590.0, Epsilon: 0.0545
+12-11 23:58:26: Episode 5830 - Average Reward (last 50): 357.4, Best: 590.0, Epsilon: 0.0542
+12-11 23:58:29: Episode 5840 - Average Reward (last 50): 362.4, Best: 590.0, Epsilon: 0.0540
+12-11 23:58:31: Episode 5850 - Average Reward (last 50): 362.1, Best: 590.0, Epsilon: 0.0537
+12-11 23:58:34: Episode 5860 - Average Reward (last 50): 358.0, Best: 590.0, Epsilon: 0.0534
+12-11 23:58:36: Episode 5870 - Average Reward (last 50): 359.8, Best: 590.0, Epsilon: 0.0532
+12-11 23:58:38: Episode 5880 - Average Reward (last 50): 363.3, Best: 590.0, Epsilon: 0.0529
+12-11 23:58:40: Episode 5890 - Average Reward (last 50): 362.3, Best: 590.0, Epsilon: 0.0526
+12-11 23:58:41: Episode 5900 - Average Reward (last 50): 371.3, Best: 590.0, Epsilon: 0.0524
+12-11 23:58:43: Episode 5910 - Average Reward (last 50): 375.6, Best: 590.0, Epsilon: 0.0521
+12-11 23:58:46: Episode 5920 - Average Reward (last 50): 379.5, Best: 590.0, Epsilon: 0.0519
+12-11 23:58:49: Episode 5930 - Average Reward (last 50): 383.7, Best: 590.0, Epsilon: 0.0516
+12-11 23:58:50: Episode 5940 - Average Reward (last 50): 386.1, Best: 590.0, Epsilon: 0.0513
+12-11 23:58:52: Episode 5950 - Average Reward (last 50): 383.0, Best: 590.0, Epsilon: 0.0511
+12-11 23:58:53: Episode 5960 - Average Reward (last 50): 390.8, Best: 590.0, Epsilon: 0.0508
+12-11 23:58:56: Episode 5970 - Average Reward (last 50): 398.9, Best: 590.0, Epsilon: 0.0506
+12-11 23:58:58: Episode 5980 - Average Reward (last 50): 415.8, Best: 590.0, Epsilon: 0.0503
+12-11 23:59:00: Episode 5990 - Average Reward (last 50): 433.6, Best: 590.0, Epsilon: 0.0501
+12-11 23:59:03: Episode 6000 - Average Reward (last 50): 453.6, Best: 590.0, Epsilon: 0.0498
+12-11 23:59:03: New best reward 609.0 (+3.2%) at episode 6003, saving model...
+12-11 23:59:05: Episode 6010 - Average Reward (last 50): 472.2, Best: 609.0, Epsilon: 0.0496
+12-11 23:59:07: Episode 6020 - Average Reward (last 50): 490.2, Best: 609.0, Epsilon: 0.0493
+12-11 23:59:08: New best reward 648.0 (+6.4%) at episode 6024, saving model...
+12-11 23:59:09: New best reward 723.0 (+11.6%) at episode 6025, saving model...
+12-11 23:59:10: Episode 6030 - Average Reward (last 50): 508.2, Best: 723.0, Epsilon: 0.0491
+12-11 23:59:12: Episode 6040 - Average Reward (last 50): 518.4, Best: 723.0, Epsilon: 0.0488
+12-11 23:59:15: Episode 6050 - Average Reward (last 50): 527.6, Best: 723.0, Epsilon: 0.0486
+12-11 23:59:18: Episode 6060 - Average Reward (last 50): 526.0, Best: 723.0, Epsilon: 0.0484
+12-11 23:59:20: Episode 6070 - Average Reward (last 50): 526.9, Best: 723.0, Epsilon: 0.0481
+12-11 23:59:22: New best reward 734.0 (+1.5%) at episode 6079, saving model...
+12-11 23:59:22: Episode 6080 - Average Reward (last 50): 532.7, Best: 734.0, Epsilon: 0.0479
+12-11 23:59:24: Episode 6090 - Average Reward (last 50): 540.4, Best: 734.0, Epsilon: 0.0476
+12-11 23:59:26: Episode 6100 - Average Reward (last 50): 553.9, Best: 734.0, Epsilon: 0.0474
+12-11 23:59:26: New best reward 744.0 (+1.4%) at episode 6101, saving model...
+12-11 23:59:28: New best reward 929.0 (+24.9%) at episode 6107, saving model...
+12-11 23:59:28: Episode 6110 - Average Reward (last 50): 591.3, Best: 929.0, Epsilon: 0.0472
+12-11 23:59:30: Episode 6120 - Average Reward (last 50): 619.5, Best: 929.0, Epsilon: 0.0469
+12-11 23:59:31: New best reward 1236.0 (+33.0%) at episode 6125, saving model...
+12-11 23:59:32: Episode 6130 - Average Reward (last 50): 675.4, Best: 1236.0, Epsilon: 0.0467
+12-11 23:59:34: New best reward 1304.0 (+5.5%) at episode 6136, saving model...
+12-11 23:59:34: New best reward 2198.0 (+68.6%) at episode 6137, saving model...
+12-11 23:59:37: New best reward 12316.0 (+460.3%) at episode 6138, saving model...
+12-11 23:59:43: New best reward 23771.0 (+93.0%) at episode 6139, saving model...

@@ -1,0 +1,9 @@
+torch
+tensorflow
+flappy-bird-gymnasium
+pyyaml
+gymnasium[box2d]
+gymnasium[atari]
+gymnasium[accept-rom-license]
+pygame
+gymnasium[other]
